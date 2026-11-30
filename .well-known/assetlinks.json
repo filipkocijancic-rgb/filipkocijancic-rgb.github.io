@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.filipkocijancic_rgb.twa",
+        "sha256_cert_fingerprints": ["19:63:5D:07:33:C6:84:E0:59:6C:D7:C6:87:FE:11:E7:57:52:8E:6A:A9:3A:59:6C:E6:7C:F6:8F:8D:B6:8D:F5"]
+      }
+    }]
